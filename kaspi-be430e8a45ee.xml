@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-13T20:08:53" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-13T22:09:32" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -7896,6 +7896,1326 @@ Charging Station, Black, P1131ABK01-EU</model>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>339660</price>
+    </offer>
+    <offer sku="AS-79097-D1">
+      <model>Коммутатор Ubiquiti USW-48-POE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>510692</price>
+    </offer>
+    <offer sku="AS-52037-D1">
+      <model>Коммутатор D-link DGS-1210-26/F3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>109990</price>
+    </offer>
+    <offer sku="AS-14511-D1">
+      <model>Машинка BMW на радиоуправлении Rastar 70900W</model>
+      <brand>Rastar</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>24610</price>
+    </offer>
+    <offer sku="AS-39893-D1">
+      <model>Корпус XG XC-370PS-2 черный</model>
+      <brand>XG</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>20612</price>
+    </offer>
+    <offer sku="AS-79701-D1">
+      <model>Коммутатор D-Link DGS-1210-10MP/FL2A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>163630</price>
+    </offer>
+    <offer sku="AS-78861-D1">
+      <model>Контактор Himel HDC3-8011 80А 220В/230В 50/60Гц</model>
+      <brand>Himel</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>46462</price>
+    </offer>
+    <offer sku="AS-69907-D1">
+      <model>Коммутатор MikroTik CRS310-1G-5S-4S+IN</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>132840</price>
+    </offer>
+    <offer sku="AS-81577-D1">
+      <model>Компьютерный корпус Formula V Air Power G9 DUO SA White без Б/П</model>
+      <brand>Formula V</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>46143</price>
+    </offer>
+    <offer sku="AS-79102-D1">
+      <model>Коммутатор Ubiquiti USW-Lite-8-POE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>91321</price>
+    </offer>
+    <offer sku="AS-53110-D1">
+      <model>Коммутатор H3C LS-1850V2-28P-HPWR-EI-GL</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>293460</price>
+    </offer>
+    <offer sku="AS-50249-D1">
+      <model>Точка доступа MikroTik RBSXTsq2nD</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>27490</price>
+    </offer>
+    <offer sku="AS-77236-D1">
+      <model>Коммутатор BDCOM S1500-16P2G2S</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>93930</price>
+    </offer>
+    <offer sku="AS-80204-D1">
+      <model>Коммутатор BDCOM IES200-L25-8T2S</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>73120</price>
+    </offer>
+    <offer sku="AS-59453-D1">
+      <model>Коммутатор D-Link DGS-1026MP/B2A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>212230</price>
+    </offer>
+    <offer sku="AS-49221-D1">
+      <model>Маршрутизатор D-Link DIR-853/URU/R3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>33930</price>
+    </offer>
+    <offer sku="AS-44510-D1">
+      <model>Маршрутизатор D-Link DIR-815/RU/R4A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>51912</price>
+    </offer>
+    <offer sku="AS-44510-D2">
+      <model>Маршрутизатор D-Link DIR-815/RU/R4A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>49111</price>
+    </offer>
+    <offer sku="AS-86845-D1">
+      <model>Спикерфон Linkvil CS20</model>
+      <brand>Linkvil</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>29882</price>
+    </offer>
+    <offer sku="AS-81143-D1">
+      <model>Блок питания 1STPLAYER SFX 850W White Gold</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>88260</price>
+    </offer>
+    <offer sku="AS-79069-D1">
+      <model>Беспроводной маршрутизатор Ubiquiti LBE-M5-23</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>46224</price>
+    </offer>
+    <offer sku="AS-73618-D1">
+      <model>Коммутатор D-Link DGS-1250-28X/A1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>138680</price>
+    </offer>
+    <offer sku="AS-74584-D1">
+      <model>Компьютерная мышь Rapoo VT1 MAX</model>
+      <brand>Rapoo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26490</price>
+    </offer>
+    <offer sku="AS-53820-D1">
+      <model>Коммутатор D-Link DGS-1100-24PV2/A3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>165190</price>
+    </offer>
+    <offer sku="AS-44471-D1">
+      <model>Клавиатура Rapoo V530 Black</model>
+      <brand>Rapoo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>23885</price>
+    </offer>
+    <offer sku="AS-57203-D1">
+      <model>Коммутатор H3C LS-1850V2-28X-HPWR-GL</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>290890</price>
+    </offer>
+    <offer sku="AS-80227-D1">
+      <model>Блок питания Gamemax GX PRO 1250G WH Gold</model>
+      <brand>Gamemax</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>91509</price>
+    </offer>
+    <offer sku="AS-50250-D1">
+      <model>Точка доступа MikroTik RBSXTsq5nD</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>31590</price>
+    </offer>
+    <offer sku="AS-76639-D1">
+      <model>Комплект вертикального заземлителя муфтовый 3 м D16 мм DKC NE1130 Горячеоцинкованная сталь</model>
+      <brand>ДКС</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>57064</price>
+    </offer>
+    <offer sku="AS-52030-D1">
+      <model>Маршрутизатор D-Link DIR-842/RU/R1B</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26452</price>
+    </offer>
+    <offer sku="AS-79322-D1">
+      <model>Блок питания GamerStorm PQ1000G</model>
+      <brand>Gamerstorm</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>76830</price>
+    </offer>
+    <offer sku="AS-67576-D1">
+      <model>IP телефон Grandstream GHP630</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>48330</price>
+    </offer>
+    <offer sku="AS-28746-D1">
+      <model>Блок питания Thermaltake Litepower RGB 650W</model>
+      <brand>Thermaltake</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>51480</price>
+    </offer>
+    <offer sku="AS-65600-D1">
+      <model>Графический планшет Huion Inspiroy 2 M (H951P)</model>
+      <brand>Huion</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>77889</price>
+    </offer>
+    <offer sku="AS-74544-D1">
+      <model>Гарнитура Jabra EVOLVE 30 II Stereo MS USB C/A adapter</model>
+      <brand>Jabra</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>74676</price>
+    </offer>
+    <offer sku="AS-55745-D1">
+      <model>Комплект кулеров для компьютерного корпуса 1STPLAYER FIREMOON M1-PLUS COMBO 3в1</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>16339</price>
+    </offer>
+    <offer sku="AS-79084-D1">
+      <model>Беспроводной маршрутизатор Ubiquiti PBE-M5-300</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>53390</price>
+    </offer>
+    <offer sku="AS-79084-D2">
+      <model>Беспроводной маршрутизатор Ubiquiti PBE-M5-300</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>53390</price>
+    </offer>
+    <offer sku="AS-79066-D1">
+      <model>Беспроводной маршрутизатор Ubiquiti LBE-5AC-Gen2</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>59779</price>
+    </offer>
+    <offer sku="AS-79066-D2">
+      <model>Беспроводной маршрутизатор Ubiquiti LBE-5AC-Gen2</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>51390</price>
+    </offer>
+    <offer sku="AS-54106-D1">
+      <model>Сетевой фильтр Legrand Премиум 5x2К+З 1,5м.</model>
+      <brand>Legrand</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>24523</price>
+    </offer>
+    <offer sku="AS-81137-D1">
+      <model>Блок питания 1STPLAYER HA 850W AA2 BK</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>47190</price>
+    </offer>
+    <offer sku="VS-327069-D1">
+      <model>Кейс CUT593A-W, ATX Full Tower, E-ATX, ATX, M-ATX, Mini-ITX, USB3.0 x 2, Type-C, TG, White</model>
+      <brand>FSP</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>59989</price>
+    </offer>
+    <offer sku="AS-67591-D1">
+      <model>Коммутатор Grandstream GWN7700MP</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>41550</price>
+    </offer>
+    <offer sku="AS-67591-D2">
+      <model>Коммутатор Grandstream GWN7700MP</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>42032</price>
+    </offer>
+    <offer sku="AS-68098-D1">
+      <model>Матричный коммутатор-удлинитель Lenkeng LKV844 (4K 4x4)</model>
+      <brand>Lenkeng</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>272989</price>
+    </offer>
+    <offer sku="AS-50239-D1">
+      <model>Коммутатор MikroTik CRS318-16P-2S+OUT</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>189990</price>
+    </offer>
+    <offer sku="AS-90708-D1">
+      <model>Настольный кронштейн с газлифтом XG MGA-1749 для 1 монитора (17"-49")</model>
+      <brand>XG</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>36975</price>
+    </offer>
+    <offer sku="AS-54679-D1">
+      <model>Контактор CHINT NXC-265 265A 220В/АС3 2НО+2НЗ 50Гц</model>
+      <brand>CHINT</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>162638</price>
+    </offer>
+    <offer sku="AS-54237-D1">
+      <model>Контактор iPower CJX2-F 400A AC 220V</model>
+      <brand>iPower</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>131580</price>
+    </offer>
+    <offer sku="AS-50227-D1">
+      <model>Маршрутизатор MikroTik RB5009UG+S+IN</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>133688</price>
+    </offer>
+    <offer sku="AS-79059-D1">
+      <model>Беспроводная точка доступа Ubiquiti UAP-nanoHD-3</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>370990</price>
+    </offer>
+    <offer sku="AS-50269-D1">
+      <model>Трансивер MikroTik S-RJ01</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>19490</price>
+    </offer>
+    <offer sku="AS-79100-D1">
+      <model>Коммутатор Ubiquiti USW-Enterprise-48-PoE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>1141460</price>
+    </offer>
+    <offer sku="AS-42586-D1">
+      <model>Коммутатор BDCOM S2528-P</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>151049</price>
+    </offer>
+    <offer sku="AS-66197-D1">
+      <model>Коммутатор D-Link DGS-1100-26MPPV2/A3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>285910</price>
+    </offer>
+    <offer sku="AS-85911-D1">
+      <model>Маршрутизатор MikroTik D53G-5HacD2HnD-TC&amp;R11e-LTE7</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>72930</price>
+    </offer>
+    <offer sku="AS-58900-D1">
+      <model>Коммутатор H3C LS-6520X-16ST-SI-GL</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>712482</price>
+    </offer>
+    <offer sku="AS-37946-D1">
+      <model>Коммутатор D-Link DGS-1010MP/A1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>82670</price>
+    </offer>
+    <offer sku="AS-80205-D1">
+      <model>Коммутатор BDCOM IES200-L25-8T4S</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>90990</price>
+    </offer>
+    <offer sku="AS-80205-D2">
+      <model>Коммутатор BDCOM IES200-L25-8T4S</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>80960</price>
+    </offer>
+    <offer sku="AS-52028-D1">
+      <model>Коммутатор D-Link DGS-1210-28MP/ME/B2A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>402350</price>
+    </offer>
+    <offer sku="AS-79099-D1">
+      <model>Коммутатор Ubiquiti USW-Enterprise-24-PoE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>630390</price>
+    </offer>
+    <offer sku="AS-53123-D1">
+      <model>Маршрутизатор H3C RT-MSR610</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>109990</price>
+    </offer>
+    <offer sku="AS-79707-D1">
+      <model>Коммутатор D-Link DGS-1210-08P/G3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>104760</price>
+    </offer>
+    <offer sku="AS-53121-D1">
+      <model>Межсетевой экран H3C NS-SecPath F100-C-A1-I</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>148818</price>
+    </offer>
+    <offer sku="AS-82603-D1">
+      <model>Беспроводная точка доступа Ubiquiti U7-Pro-XGS</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>239832</price>
+    </offer>
+    <offer sku="AS-86904-D1">
+      <model>Компьютерный корпус Thermaltake TR100 Koralie Edition без Б/П</model>
+      <brand>Thermaltake</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>88560</price>
+    </offer>
+    <offer sku="AS-64072-D1">
+      <model>Коммутатор MikroTik CRS326-24S+2Q+RM</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>389090</price>
+    </offer>
+    <offer sku="AS-42768-D1">
+      <model>Коммутатор BDCOM S3900-24T6X</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>298380</price>
+    </offer>
+    <offer sku="AS-82548-D1">
+      <model>Сетевой маршрутизатор Ubiquiti UDR7</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>268950</price>
+    </offer>
+    <offer sku="AS-36157-D1">
+      <model>Маршрутизатор D-Link DWR-956/4HDB1E</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>92170</price>
+    </offer>
+    <offer sku="AS-36157-D2">
+      <model>Маршрутизатор D-Link DWR-956/4HDB1E</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>144297</price>
+    </offer>
+    <offer sku="AS-36157-D3">
+      <model>Маршрутизатор D-Link DWR-956/4HDB1E</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>102068</price>
+    </offer>
+    <offer sku="AS-79101-D1">
+      <model>Коммутатор Ubiquiti USW-Lite-16-POE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>159690</price>
+    </offer>
+    <offer sku="AS-62522-D1">
+      <model>Клавиатура Varmilo Eucalyptus VXT67 Cherry Mx Brown</model>
+      <brand>Varmilo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>66130</price>
+    </offer>
+    <offer sku="AS-50236-D1">
+      <model>Коммутатор MikroTik CSS326-24G-2S+RM</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>100679</price>
+    </offer>
+    <offer sku="AS-79108-D1">
+      <model>Коммутатор Ubiquiti USW-Pro-HD-24-PoE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>825490</price>
+    </offer>
+    <offer sku="AS-73617-D1">
+      <model>Коммутатор D-Link DGS-1210-28MP/F3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>305150</price>
+    </offer>
+    <offer sku="AS-50234-D1">
+      <model>Коммутатор MikroTik CSS610-1Gi-7R-2S+OUT</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>99490</price>
+    </offer>
+    <offer sku="AS-50234-D2">
+      <model>Коммутатор MikroTik CSS610-1Gi-7R-2S+OUT</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>98350</price>
+    </offer>
+    <offer sku="AS-67532-D1">
+      <model>Маршрутизатор MikroTik L009UiGS-2HaxD-IN</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>88990</price>
+    </offer>
+    <offer sku="AS-79077-D1">
+      <model>Беспроводной маршрутизатор Ubiquiti NSM2</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>63580</price>
+    </offer>
+    <offer sku="AS-79077-D2">
+      <model>Беспроводной маршрутизатор Ubiquiti NSM2</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>63004</price>
+    </offer>
+    <offer sku="AS-79098-D1">
+      <model>Коммутатор Ubiquiti USW-Aggregation</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>212885</price>
+    </offer>
+    <offer sku="AS-61745-D1">
+      <model>Коммутатор D-Link DGS-1100-26MPV2/A3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>223490</price>
+    </offer>
+    <offer sku="AS-79123-D1">
+      <model>Сетевой маршрутизатор Ubiquiti UCG-Ultra</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>86790</price>
+    </offer>
+    <offer sku="AS-87973-D1">
+      <model>Маршрутизатор MikroTik LHGGR&amp;R11e-LTE7</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>109882</price>
+    </offer>
+    <offer sku="AS-79056-D1">
+      <model>Беспроводная точка доступа Ubiquiti UAP-AC-PRO</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>110990</price>
+    </offer>
+    <offer sku="AS-79056-D2">
+      <model>Беспроводная точка доступа Ubiquiti UAP-AC-PRO</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>110973</price>
+    </offer>
+    <offer sku="AS-42870-D1">
+      <model>Коммутатор H3C LS-5120V2-28P-LI-GL</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>140258</price>
+    </offer>
+    <offer sku="AS-32199-D1">
+      <model>Коммутатор D-Link DGS-1008MP/B1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>62290</price>
+    </offer>
+    <offer sku="AS-32199-D2">
+      <model>Коммутатор D-Link DGS-1008MP/B1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>74990</price>
+    </offer>
+    <offer sku="AS-53822-D1">
+      <model>Коммутатор D-Link DGS-1210-10P/F3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>129990</price>
+    </offer>
+    <offer sku="AS-64077-D1">
+      <model>Точка доступа MikroTik L22UGS-5HaxD2HaxD-15S</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>127570</price>
+    </offer>
+    <offer sku="AS-84009-D1">
+      <model>Коммутатор Ubiquiti USW-ENTERPRISE-8-POE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>382890</price>
+    </offer>
+    <offer sku="AS-50238-D1">
+      <model>Коммутатор MikroTik CRS112-8P-4S-IN</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>152490</price>
+    </offer>
+    <offer sku="AS-50237-D1">
+      <model>Коммутатор MikroTik CRS318-1Fi-15Fr-2S-OUT</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>107758</price>
+    </offer>
+    <offer sku="AS-79057-D1">
+      <model>Беспроводная точка доступа Ubiquiti UAP-FlexHD</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>140488</price>
+    </offer>
+    <offer sku="AS-79057-D2">
+      <model>Беспроводная точка доступа Ubiquiti UAP-FlexHD</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>140490</price>
+    </offer>
+    <offer sku="AS-79700-D1">
+      <model>Коммутатор D-Link DGS-1024D/J1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>55990</price>
+    </offer>
+    <offer sku="AS-59495-D1">
+      <model>Коммутатор D-Link DGS-1210-28XS/ME/B2A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>324990</price>
+    </offer>
+    <offer sku="AS-37178-D1">
+      <model>Коммутатор D-Link DGS-1210-52P/ME/B1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>550570</price>
+    </offer>
+    <offer sku="AS-79115-D1">
+      <model>Маршрутизатор Ubiquiti ER-X-SFP</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>55750</price>
+    </offer>
+    <offer sku="AS-79115-D2">
+      <model>Маршрутизатор Ubiquiti ER-X-SFP</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>53946</price>
+    </offer>
+    <offer sku="AS-72240-D1">
+      <model>Точка доступа MikroTik RBwAPR-2nD</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>58020</price>
+    </offer>
+    <offer sku="AS-79110-D1">
+      <model>Беспроводная точка доступа Ubiquiti U6-Mesh-Pro</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>173740</price>
+    </offer>
+    <offer sku="AS-61440-D1">
+      <model>Клавиатура VGN V98Pro V2 31918 Twilight</model>
+      <brand>VGN</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>55810</price>
+    </offer>
+    <offer sku="AS-61440-D2">
+      <model>Клавиатура VGN V98Pro V2 31918 Twilight</model>
+      <brand>VGN</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>56632</price>
+    </offer>
+    <offer sku="AS-61441-D1">
+      <model>Клавиатура VGN V98Pro V2 31925 Forest</model>
+      <brand>VGN</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>55810</price>
+    </offer>
+    <offer sku="AS-72074-D1">
+      <model>Коммутатор MikroTik CRS312-4C+8XG-RM</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>457988</price>
+    </offer>
+    <offer sku="AS-80524-D1">
+      <model>Коммутатор BDCOM S2500-8T2S</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>60490</price>
+    </offer>
+    <offer sku="AS-79706-D1">
+      <model>Коммутатор D-Link DGS-1100-18PV2/A3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>172990</price>
+    </offer>
+    <offer sku="AS-79706-D2">
+      <model>Коммутатор D-Link DGS-1100-18PV2/A3A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>172990</price>
+    </offer>
+    <offer sku="AS-50258-D1">
+      <model>Маршрутизатор MikroTik RBD53iG-5HacD2HnD</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>73790</price>
+    </offer>
+    <offer sku="AS-51200-D1">
+      <model>IP-АТС Grandstream UCM6300A</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>152774</price>
+    </offer>
+    <offer sku="AS-45480-D1">
+      <model>Коммутатор H3C LS-5560S-28P-SI-GL</model>
+      <brand>H3C</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>314840</price>
+    </offer>
+    <offer sku="AS-76159-D1">
+      <model>Коммутатор D-Link DGS-1250-52X/A1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>342200</price>
+    </offer>
+    <offer sku="AS-79075-D1">
+      <model>Беспроводной маршрутизатор Ubiquiti NBE-M5-16</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>54170</price>
+    </offer>
+    <offer sku="AS-57052-D1">
+      <model>Контактор iPower CJX2-D40 AC 220V</model>
+      <brand>iPower</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>17630</price>
+    </offer>
+    <offer sku="VS-327064-D1">
+      <model>Кейс FSP U691-WP, Panoramic ATX Ultra Tower, ATX(BTF), M-ATX, Mini-ITX, USB3.0 x 2, Type-C, TG, White</model>
+      <brand>FSP</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>99989</price>
+    </offer>
+    <offer sku="VS-327064-D2">
+      <model>Кейс FSP U691-WP, Panoramic ATX Ultra Tower, ATX(BTF), M-ATX, Mini-ITX, USB3.0 x 2, Type-C, TG, White</model>
+      <brand>FSP</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>202174</price>
+    </offer>
+    <offer sku="AS-82193-D1">
+      <model>Коммутатор D-Link DGS-1018P/B1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>148490</price>
+    </offer>
+    <offer sku="AS-67611-D1">
+      <model>Коммутатор Grandstream GWN7831</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>234820</price>
+    </offer>
+    <offer sku="AS-68533-D1">
+      <model>Сетевой маршрутизатор MikroTik RB1100x4</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>206380</price>
+    </offer>
+    <offer sku="AS-67603-D1">
+      <model>Коммутатор Grandstream GWN7811</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>76960</price>
+    </offer>
+    <offer sku="AS-50229-D1">
+      <model>Маршрутизатор MikroTik CCR2004-16G-2S+PC</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>311488</price>
+    </offer>
+    <offer sku="AS-67607-D1">
+      <model>Коммутатор Grandstream GWN7813P</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>266300</price>
+    </offer>
+    <offer sku="AS-79085-D1">
+      <model>Беспроводной маршрутизатор Ubiquiti PBE-M5-400</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>78259</price>
+    </offer>
+    <offer sku="AS-79085-D2">
+      <model>Беспроводной маршрутизатор Ubiquiti PBE-M5-400</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>76849</price>
+    </offer>
+    <offer sku="AS-88366-D1">
+      <model>Блок питания GamerStorm PF650X</model>
+      <brand>Gamerstorm</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>28480</price>
+    </offer>
+    <offer sku="AS-51234-D1">
+      <model>Коммутатор Grandstream GWN7802</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>92560</price>
+    </offer>
+    <offer sku="AS-90484-D1">
+      <model>Компьютерная мышь Rapoo MT750S</model>
+      <brand>Rapoo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>46509</price>
+    </offer>
+    <offer sku="AS-90484-D2">
+      <model>Компьютерная мышь Rapoo MT750S</model>
+      <brand>Rapoo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>37869</price>
+    </offer>
+    <offer sku="AS-64075-D1">
+      <model>Маршрутизатор MikroTik L009UiGS-RM</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>80522</price>
+    </offer>
+    <offer sku="AS-79063-D1">
+      <model>Беспроводная точка доступа Ubiquiti AF-5XHD</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>321970</price>
+    </offer>
+    <offer sku="AS-58580-D1">
+      <model>Коммутатор BDCOM S1500-8P2G</model>
+      <brand>BDCOM</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>34990</price>
+    </offer>
+    <offer sku="AS-51213-D1">
+      <model>Точка доступа маршрутизатор Grandstream GWN7062</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>35498</price>
+    </offer>
+    <offer sku="AS-60376-D1">
+      <model>Блок питания Chieftec Force CPS-500S</model>
+      <brand>Chieftec</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>31432</price>
+    </offer>
+    <offer sku="AS-63703-D1">
+      <model>Блок питания Huntkey GX 750PRO</model>
+      <brand>Huntkey</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>36920</price>
+    </offer>
+    <offer sku="AS-29301-D1">
+      <model>Коммутатор D-Link DES-1005P/B1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>31865</price>
+    </offer>
+    <offer sku="AS-86809-D1">
+      <model>IP-телефон Fanvil V60W</model>
+      <brand>Fanvil</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>34314</price>
+    </offer>
+    <offer sku="AS-69597-D1">
+      <model>Блок питания GamerStorm PN850М</model>
+      <brand>Gamerstorm</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>74690</price>
+    </offer>
+    <offer sku="AS-50256-D1">
+      <model>Маршрутизатор MikroTik RB951Ui-2nD</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>30650</price>
+    </offer>
+    <offer sku="AS-77791-D1">
+      <model>Блок питания Formula V FV-1200PM</model>
+      <brand>Formula V</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>86950</price>
+    </offer>
+    <offer sku="AS-77263-D1">
+      <model>Блок питания GamerStorm PF600X</model>
+      <brand>Gamerstorm</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>28660</price>
+    </offer>
+    <offer sku="AS-79093-D1">
+      <model>Коммутатор Ubiquiti USW-16-POE</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>240190</price>
+    </offer>
+    <offer sku="AS-63706-D1">
+      <model>Блок питания Huntkey ECO750</model>
+      <brand>Huntkey</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>33450</price>
+    </offer>
+    <offer sku="AS-38127-D1">
+      <model>Маршрутизатор D-Link DIR-822/RU/E1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26390</price>
+    </offer>
+    <offer sku="AS-38127-D2">
+      <model>Маршрутизатор D-Link DIR-822/RU/E1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26390</price>
+    </offer>
+    <offer sku="AS-38127-D3">
+      <model>Маршрутизатор D-Link DIR-822/RU/E1A</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26390</price>
+    </offer>
+    <offer sku="AS-77261-D1">
+      <model>Блок питания GamerStorm PF500X</model>
+      <brand>Gamerstorm</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26380</price>
+    </offer>
+    <offer sku="AS-77798-D1">
+      <model>Блок питания Formula V FV-850BD</model>
+      <brand>Formula V</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>53250</price>
+    </offer>
+    <offer sku="AS-77798-D2">
+      <model>Блок питания Formula V FV-850BD</model>
+      <brand>Formula V</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>38798</price>
+    </offer>
+    <offer sku="AS-55716-D1">
+      <model>Компьютерный корпус 1STPLAYER BLACK.SIR B7-BK без Б/П</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>30500</price>
+    </offer>
+    <offer sku="AS-36406-D1">
+      <model>Графический планшет Huion HS611</model>
+      <brand>Huion</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>47812</price>
+    </offer>
+    <offer sku="AS-36406-D2">
+      <model>Графический планшет Huion HS611</model>
+      <brand>Huion</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>47812</price>
+    </offer>
+    <offer sku="AS-47481-D1">
+      <model>Маршрутизатор MikroTik RB760iGS</model>
+      <brand>MikroTik</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>50990</price>
+    </offer>
+    <offer sku="AS-79051-D1">
+      <model>Беспроводная точка доступа Ubiquiti U7-Pro</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>154499</price>
+    </offer>
+    <offer sku="AS-79047-D1">
+      <model>Беспроводная точка доступа Ubiquiti U6-Pro</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>139540</price>
+    </offer>
+    <offer sku="AS-41261-D1">
+      <model>Маршрутизатор D-Link DIR-841/RU/A1B</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>26790</price>
+    </offer>
+    <offer sku="AS-41261-D2">
+      <model>Маршрутизатор D-Link DIR-841/RU/A1B</model>
+      <brand>D-Link</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>22530</price>
+    </offer>
+    <offer sku="AS-58686-D1">
+      <model>Коммутатор Mercusys MS105GP</model>
+      <brand>Mercusys</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>25590</price>
+    </offer>
+    <offer sku="AS-87297-D1">
+      <model>Беспроводная точка доступа Ubiquiti UDW</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>887778</price>
+    </offer>
+    <offer sku="AS-64264-D1">
+      <model>Гарнитура Jabra Evolve2 55 Link380c MS Stereo Stand</model>
+      <brand>Jabra</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>129574</price>
+    </offer>
+    <offer sku="AS-58687-D1">
+      <model>Коммутатор Mercusys MS110P</model>
+      <brand>Mercusys</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>25580</price>
     </offer>
   </offers>
 </kaspi_catalog>
