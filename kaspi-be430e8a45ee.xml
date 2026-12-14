@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-14T20:31:40" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-14T20:55:22" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -9233,62 +9233,6 @@ Charging Station, Black, P1131ABK01-EU</model>
       </availabilities>
       <price>66900</price>
     </offer>
-    <offer sku="AS-60515">
-      <model>Крепление для OPS модуля Samsung CY-PBRK200XEN</model>
-      <brand>Samsung</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>37450</price>
-    </offer>
-    <offer sku="AS-67231">
-      <model>Портативный внешний аккумулятор Xiaomi 18W Power Bank 30000mAh GL</model>
-      <brand>Xiaomi</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>18990</price>
-    </offer>
-    <offer sku="AS-69950">
-      <model>Объектив Canon RF 1200 mm F8 L IS USM</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>24795000</price>
-    </offer>
-    <offer sku="AS-63299">
-      <model>Тонер-картридж Canon TONER T07 CYAN 3642C001AA</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>288356</price>
-    </offer>
-    <offer sku="AS-61165">
-      <model>Аккумулятор Canon BATTERY BP-A60 (OTH)</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>223770</price>
-    </offer>
-    <offer sku="AS-62178">
-      <model>Протяжный Сканер Canon imageFORMULA P-215 II</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>190392</price>
-    </offer>
-    <offer sku="AS-61168">
-      <model>Фотобумага Canon ZINK PAPER ZP-2030 50 SHEETS EXP HB</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>32980</price>
-    </offer>
     <offer sku="AS-56677">
       <model>TV/FM мех-м MERTEN MTN466099 D-Life оконечный, 0/4,5DB</model>
       <brand>Schneider Electric</brand>
@@ -9296,14 +9240,6 @@ Charging Station, Black, P1131ABK01-EU</model>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>16778</price>
-    </offer>
-    <offer sku="AS-62882">
-      <model>Ролик отделения Canon ROLLER, SEPARATION FL4-0150-000</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>34332</price>
     </offer>
   </offers>
 </kaspi_catalog>
