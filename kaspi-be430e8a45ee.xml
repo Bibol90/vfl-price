@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-14T20:55:22" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-14T22:11:55" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -9240,6 +9240,142 @@ Charging Station, Black, P1131ABK01-EU</model>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>16778</price>
+    </offer>
+    <offer sku="AS-81141">
+      <model>Блок питания 1STPLAYER HA 850W BA2 BK</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>70900</price>
+    </offer>
+    <offer sku="AS-81136">
+      <model>Блок питания 1STPLAYER HA 750W AA2 BK</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>42900</price>
+    </offer>
+    <offer sku="AS-56121">
+      <model>Блок питания Zalman MegaMax 600W ZM600-TXII(V2) Standard</model>
+      <brand>Zalman</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>35900</price>
+    </offer>
+    <offer sku="AS-60803">
+      <model>Диммер SE EPH6800161 Asfora LED RC-370Вт алюминий</model>
+      <brand>Schneider Electric</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>42823</price>
+    </offer>
+    <offer sku="AS-78863">
+      <model>Контактор Himel HDC3-9511 95А 220В/230В 50/60Гц</model>
+      <brand>Himel</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>56678</price>
+    </offer>
+    <offer sku="AS-55686">
+      <model>Блок питания 1STPLAYER DK PREMIUM 800W Bronze</model>
+      <brand>1STPLAYER</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>34590</price>
+    </offer>
+    <offer sku="VS-312539">
+      <model>Картридж C13T55K30N Vivid Magenta 700 ml Epson</model>
+      <brand>Epson</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>235614</price>
+    </offer>
+    <offer sku="AS-59994">
+      <model>Чернильный картридж Canon PFI-310 Cyan</model>
+      <brand>Canon</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>169568</price>
+    </offer>
+    <offer sku="VS-302137">
+      <model>Картридж Epson C13T50U100 с черными чернилами для печати на глянцевых носителях (350 мл)</model>
+      <brand>Epson</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>175828</price>
+    </offer>
+    <offer sku="AS-30283">
+      <model>Надувной бассейн детский Intex 58484NP</model>
+      <brand>Intex</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>65180</price>
+    </offer>
+    <offer sku="VS-312533">
+      <model>Картридж C13T55KB00 Green 700 ml Epson</model>
+      <brand>Epson</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>205702</price>
+    </offer>
+    <offer sku="AS-73855">
+      <model>Кнопочный выключатель мех-м MERTEN MTN3155-0000 D-Life 2х клавишный</model>
+      <brand>Schneider Electric</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>41962</price>
+    </offer>
+    <offer sku="AS-38294">
+      <model>Монитор 23'' X-game HS230LED</model>
+      <brand>XG</brand>
+      <availabilities>
+        <availability available="no" storeId="PP1"/>
+      </availabilities>
+      <price>44990</price>
+    </offer>
+    <offer sku="AS-58742">
+      <model>Центральная накладка MERTEN MTN5775-6051 D-Life для сенсорного термостата шампань</model>
+      <brand>Schneider Electric</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>56269</price>
+    </offer>
+    <offer sku="AS-97247">
+      <model>Трансивер А-Оптик AO-SFP-ZX-120D</model>
+      <brand>А-Оптик</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>36166</price>
+    </offer>
+    <offer sku="AS-67581">
+      <model>DECT IP телефон Grandstream DP725</model>
+      <brand>Grandstream</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>45510</price>
+    </offer>
+    <offer sku="AS-54695">
+      <model>Тепловое реле CHINT NXR-25 4-6A</model>
+      <brand>CHINT</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP1"/>
+      </availabilities>
+      <price>6790</price>
     </offer>
   </offers>
 </kaspi_catalog>
