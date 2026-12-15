@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-15T09:14:28" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-15T16:53:15" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -711,7 +711,7 @@
       <model>Кабель прямого подключения А-Оптик AO-DAC-10G-5D</model>
       <brand>А-Оптик</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>17990</price>
     </offer>
@@ -2155,7 +2155,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Беспроводная точка доступа Ubiquiti U6+</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>76490</price>
     </offer>
@@ -2715,7 +2715,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Компьютерный корпус Gamemax Precision 2 White без Б/П</model>
       <brand>Gamemax</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>41320</price>
     </offer>
@@ -2779,7 +2779,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Маршрутизатор MikroTik wAPGR-5HaxD2HaxD&amp;R11e-LTE7</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>103840</price>
     </offer>
@@ -2811,7 +2811,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Муфта оптическая А-Оптик FOSC-400A4-24F</model>
       <brand>А-Оптик</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>15300</price>
     </offer>
@@ -3309,7 +3309,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Беспроводной маршрутизатор Ubiquiti PBE-2AC-400</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>97390</price>
     </offer>
@@ -3613,7 +3613,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор MikroTik CSS610-8G-2S+IN</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>75840</price>
     </offer>
@@ -3693,7 +3693,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Блок питания Supermicro PWS-655P-1HS</model>
       <brand>Supermicro</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>76770</price>
     </offer>
@@ -4125,7 +4125,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор MikroTik CRS317-1G-16S+RM</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>300100</price>
     </offer>
@@ -4205,7 +4205,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Точка доступа MikroTik RBwAPGR-5HacD2HnD&amp;R11e-LTE6</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>134940</price>
     </offer>
@@ -7693,7 +7693,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Сетевой фильтр Legrand Премиум 694535 3x2К+З 3м</model>
       <brand>Legrand</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>20560</price>
     </offer>
@@ -9289,22 +9289,6 @@ Charging Station, Black, P1131ABK01-EU</model>
       </availabilities>
       <price>34590</price>
     </offer>
-    <offer sku="VS-312539">
-      <model>Картридж C13T55K30N Vivid Magenta 700 ml Epson</model>
-      <brand>Epson</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>235614</price>
-    </offer>
-    <offer sku="AS-59994">
-      <model>Чернильный картридж Canon PFI-310 Cyan</model>
-      <brand>Canon</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>169568</price>
-    </offer>
     <offer sku="VS-302137">
       <model>Картридж Epson C13T50U100 с черными чернилами для печати на глянцевых носителях (350 мл)</model>
       <brand>Epson</brand>
@@ -9321,14 +9305,6 @@ Charging Station, Black, P1131ABK01-EU</model>
       </availabilities>
       <price>65180</price>
     </offer>
-    <offer sku="VS-312533">
-      <model>Картридж C13T55KB00 Green 700 ml Epson</model>
-      <brand>Epson</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP1"/>
-      </availabilities>
-      <price>205702</price>
-    </offer>
     <offer sku="AS-73855">
       <model>Кнопочный выключатель мех-м MERTEN MTN3155-0000 D-Life 2х клавишный</model>
       <brand>Schneider Electric</brand>
@@ -9336,14 +9312,6 @@ Charging Station, Black, P1131ABK01-EU</model>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>41962</price>
-    </offer>
-    <offer sku="AS-38294">
-      <model>Монитор 23'' X-game HS230LED</model>
-      <brand>XG</brand>
-      <availabilities>
-        <availability available="no" storeId="PP1"/>
-      </availabilities>
-      <price>44990</price>
     </offer>
     <offer sku="AS-58742">
       <model>Центральная накладка MERTEN MTN5775-6051 D-Life для сенсорного термостата шампань</model>
