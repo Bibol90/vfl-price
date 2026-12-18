@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-17T09:44:53" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-18T08:57:47" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -679,7 +679,7 @@
       <model>Маршрутизатор MikroTik RB5009UPr+S+IN</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>180490</price>
     </offer>
@@ -1463,7 +1463,7 @@
       <model>Жесткий диск Synology HAT5320-24T</model>
       <brand>Synology</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>1006160</price>
     </offer>
@@ -1964,7 +1964,7 @@ for Mobile and Apple watch</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>30550</price>
+      <price>27990</price>
     </offer>
     <offer sku="AS-50217">
       <model>Маршрутизатор MikroTik RB750r2</model>
@@ -2141,7 +2141,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>42940</price>
+      <price>39205</price>
     </offer>
     <offer sku="AS-50227">
       <model>Маршрутизатор MikroTik RB5009UG+S+IN</model>
@@ -2299,7 +2299,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Трансивер Ubiquiti UACC-OM-SM-1G-S (2 pack)</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>17940</price>
     </offer>
@@ -2765,7 +2765,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>112620</price>
+      <price>102178</price>
     </offer>
     <offer sku="AS-80205">
       <model>Коммутатор BDCOM IES200-L25-8T4S</model>
@@ -3231,7 +3231,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>94550</price>
+      <price>85537</price>
     </offer>
     <offer sku="AS-94862">
       <model>Коммутатор HiLook NS-0526P-225(B)</model>
@@ -3239,7 +3239,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>120360</price>
+      <price>111270</price>
     </offer>
     <offer sku="AS-79707">
       <model>Коммутатор D-Link DGS-1210-08P/G3A</model>
@@ -4045,7 +4045,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Полка стационарная для серверного шкафа SHIP 700180100</model>
       <brand>Ship</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>13990</price>
     </offer>
@@ -4245,7 +4245,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>IP-телефон Fanvil V66 Pro</model>
       <brand>Fanvil</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>92230</price>
     </offer>
@@ -4479,7 +4479,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>35610</price>
+      <price>31982</price>
     </offer>
     <offer sku="AS-53110">
       <model>Коммутатор H3C LS-1850V2-28P-HPWR-EI-GL</model>
@@ -5207,7 +5207,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>90320</price>
+      <price>80382</price>
     </offer>
     <offer sku="AS-51203">
       <model>IP-АТС Grandstream UCM6308A</model>
@@ -5893,7 +5893,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Принтер этикеток Honeywell PC42E-T (PC42E-TB02200)</model>
       <brand>Honeywell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>89980</price>
     </offer>
@@ -6037,7 +6037,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Блок питания GamerStorm PN850М</model>
       <brand>Gamerstorm</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>68100</price>
     </offer>
@@ -6173,7 +6173,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Графический планшет Huion Kamvas 22 Gen 3</model>
       <brand>Huion</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>313380</price>
     </offer>
@@ -6573,7 +6573,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>IP-телефон Fanvil V60P</model>
       <brand>Fanvil</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>24680</price>
     </offer>
@@ -6687,7 +6687,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>9750</price>
+      <price>9660</price>
     </offer>
     <offer sku="AS-68344">
       <model>Графический планшет Wacom One pen tablet small - N (CTC4110WLW1B) Чёрный</model>
@@ -6701,7 +6701,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Вентиляторная панель для шкафов SE серии с термостатом SHIP 701024002T</model>
       <brand>Ship</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>23860</price>
     </offer>
@@ -6917,7 +6917,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>IP-камера TP-Link Tapo TC41</model>
       <brand>TP-Link</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>29150</price>
     </offer>
@@ -6967,7 +6967,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>20210</price>
+      <price>18100</price>
     </offer>
     <offer sku="AS-83679">
       <model>PoE адаптер Ubiquiti UACC-PoE+-2.5G</model>
@@ -7079,13 +7079,13 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>44110</price>
+      <price>42300</price>
     </offer>
     <offer sku="AS-47481">
       <model>Маршрутизатор MikroTik RB760iGS</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>49260</price>
     </offer>
@@ -7693,7 +7693,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Сетевой фильтр Legrand Премиум 694535 3x2К+З 3м</model>
       <brand>Legrand</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>20560</price>
     </offer>
@@ -9029,7 +9029,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Блок питания GamerStorm PN850М</model>
       <brand>Gamerstorm</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>74690</price>
     </offer>
@@ -9149,7 +9149,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Маршрутизатор MikroTik RB760iGS</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>50990</price>
     </offer>
@@ -9285,7 +9285,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Блок питания 1STPLAYER DK PREMIUM 800W Bronze</model>
       <brand>1STPLAYER</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>34590</price>
     </offer>
