@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-21T08:15:36" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-22T09:08:32" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -55,7 +55,7 @@
       <model>Коммутатор Ubiquiti USW-48-POE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>521390</price>
     </offer>
@@ -711,7 +711,7 @@
       <model>Кабель прямого подключения А-Оптик AO-DAC-10G-5D</model>
       <brand>А-Оптик</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>17990</price>
     </offer>
@@ -735,7 +735,7 @@
       <model>Комплект вертикального заземлителя муфтовый 3 м D16 мм DKC NE1130 Горячеоцинкованная сталь</model>
       <brand>ДКС</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>53580</price>
     </offer>
@@ -775,7 +775,7 @@
       <model>Сканер штрих-кода Honeywell Voyager XP 1400G (1400GSR-2USB-1)</model>
       <brand>Honeywell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>35120</price>
     </offer>
@@ -991,7 +991,7 @@
       <model>Графический планшет Huion Inspiroy 2 M (H951P)</model>
       <brand>Huion</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>39460</price>
     </offer>
@@ -1463,7 +1463,7 @@
       <model>Жесткий диск Synology HAT5320-24T</model>
       <brand>Synology</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>1006160</price>
     </offer>
@@ -1895,7 +1895,7 @@
       <model>Трансивер H3C SFP-XG-SX-MM850-E</model>
       <brand>H3C</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>36490</price>
     </offer>
@@ -1922,7 +1922,7 @@ for Mobile and Apple watch</model>
       <model>Кулер для компьютерного корпуса Thermaltake Riing 12 RGB Sync Edition (3-Fan Pack)</model>
       <brand>Thermaltake</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>19550</price>
     </offer>
@@ -2971,7 +2971,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор MikroTik CRS310-8G+2S+IN</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>131070</price>
     </offer>
@@ -3133,7 +3133,7 @@ Charging Station, Black, P1131ABK01-EU</model>
  Power Bank B832-SL 35W 10000mAh with USB-C Cable</model>
       <brand>B832-SL</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>15400</price>
     </offer>
@@ -3223,7 +3223,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>208360</price>
+      <price>197490</price>
     </offer>
     <offer sku="AS-94861">
       <model>Коммутатор HiLook NS-0518P-125(B)</model>
@@ -4125,7 +4125,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор MikroTik CRS317-1G-16S+RM</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>300100</price>
     </offer>
@@ -4301,7 +4301,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор BDCOM S2900-24T4X</model>
       <brand>BDCOM</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>151970</price>
     </offer>
@@ -5781,7 +5781,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Трансивер H3C SFP-GE-LX-SM1310-A</model>
       <brand>H3C</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>21290</price>
     </offer>
@@ -5847,7 +5847,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>31330</price>
+      <price>29730</price>
     </offer>
     <offer sku="AS-42169">
       <model>Автоматический выключатель SE R9F02263 (АВ) 2P B 63А 6 kA</model>
@@ -6253,7 +6253,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Компьютерная мышь Endgame Gear OP1 8k v2 White</model>
       <brand>Endgame Gear</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>41450</price>
     </offer>
@@ -6429,7 +6429,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор BDCOM S2510-P</model>
       <brand>BDCOM</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>107200</price>
     </offer>
@@ -7085,7 +7085,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Маршрутизатор MikroTik RB760iGS</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>49260</price>
     </offer>
@@ -7901,7 +7901,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор Ubiquiti USW-48-POE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>510692</price>
     </offer>
@@ -8117,7 +8117,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Комплект вертикального заземлителя муфтовый 3 м D16 мм DKC NE1130 Горячеоцинкованная сталь</model>
       <brand>ДКС</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>57064</price>
     </offer>
@@ -8157,7 +8157,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Графический планшет Huion Inspiroy 2 M (H951P)</model>
       <brand>Huion</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>77889</price>
     </offer>
@@ -9149,7 +9149,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Маршрутизатор MikroTik RB760iGS</model>
       <brand>MikroTik</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>50990</price>
     </offer>
