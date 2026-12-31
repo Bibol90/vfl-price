@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-30T09:02:23" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-31T08:36:40" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>V-FL</company>
   <merchantid>7349003</merchantid>
   <offers>
@@ -841,7 +841,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>62170</price>
+      <price>62040</price>
     </offer>
     <offer sku="AS-76217">
       <model>Компьютерная мышь Ajazz AJ179 PRO White</model>
@@ -857,7 +857,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>113100</price>
+      <price>112860</price>
     </offer>
     <offer sku="AS-74584">
       <model>Компьютерная мышь Rapoo VT1 MAX</model>
@@ -921,7 +921,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>55680</price>
+      <price>55570</price>
     </offer>
     <offer sku="AS-87930">
       <model>Портативный внешний аккумулятор Anker 5000mAh (A1653H11) Черный</model>
@@ -945,7 +945,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>22480</price>
+      <price>22440</price>
     </offer>
     <offer sku="AS-83597">
       <model>Вентилятор серверный Supermicro FAN-0154L4</model>
@@ -1033,7 +1033,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>33490</price>
+      <price>33420</price>
     </offer>
     <offer sku="AS-49221">
       <model>Маршрутизатор D-Link DIR-853/URU/R3A</model>
@@ -1073,7 +1073,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>18110</price>
+      <price>18070</price>
     </offer>
     <offer sku="VS-332934">
       <model>ИБП FSP iFP 600 360W/батарея 12V 7Ah/USB port/RJ 45/2 розетки Euro/ЖК дисплей</model>
@@ -1081,7 +1081,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>25610</price>
+      <price>25560</price>
     </offer>
     <offer sku="AS-14556">
       <model>Автоматический выключатель iPower ВА57-400 3P 400A</model>
@@ -1145,7 +1145,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>20480</price>
+      <price>20450</price>
     </offer>
     <offer sku="AS-89019">
       <model>Компьютерная мышь Dark Project Novus SE Black</model>
@@ -1185,7 +1185,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>247550</price>
+      <price>247010</price>
     </offer>
     <offer sku="AS-23549">
       <model>Стилус Wacom LP1100K</model>
@@ -1265,7 +1265,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>60400</price>
+      <price>60270</price>
     </offer>
     <offer sku="AS-64066">
       <model>Маршрутизатор MikroTik CCR2004-1G-2XS-PCIe</model>
@@ -1329,7 +1329,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>47430</price>
+      <price>47330</price>
     </offer>
     <offer sku="VS-336707">
       <model>Пауэрбанк Сhoetech Power Bank B812C-SLGO 10000mah PD30W "MINI BAG"</model>
@@ -1337,7 +1337,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>15720</price>
+      <price>15690</price>
     </offer>
     <offer sku="VS-336708">
       <model>Пауэрбанк Сhoetech Power Bank B812C-SLWH 10000mah  PD30W "MINI BAG"</model>
@@ -1345,7 +1345,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>15720</price>
+      <price>15690</price>
     </offer>
     <offer sku="VS-327069">
       <model>Кейс CUT593A-W, ATX Full Tower, E-ATX, ATX, M-ATX, Mini-ITX, USB3.0 x 2, Type-C, TG, White</model>
@@ -1353,7 +1353,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>38580</price>
+      <price>38500</price>
     </offer>
     <offer sku="AS-53109">
       <model>Коммутатор H3C LS-1850V2-10P-EI-GL</model>
@@ -1401,7 +1401,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>26420</price>
+      <price>26360</price>
     </offer>
     <offer sku="AS-72478">
       <model>Контактор КРМ iPower CJ19-95A 40кВАр 2НО+1НЗ 230В</model>
@@ -1433,7 +1433,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>149440</price>
+      <price>149120</price>
     </offer>
     <offer sku="AS-87279">
       <model>Сетевой Коммутатор Ubiquiti USW-Ultra-60W</model>
@@ -1457,7 +1457,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>30550</price>
+      <price>30480</price>
     </offer>
     <offer sku="AS-83090">
       <model>Жесткий диск Synology HAT5320-24T</model>
@@ -1497,7 +1497,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>278800</price>
+      <price>278190</price>
     </offer>
     <offer sku="AS-81933">
       <model>Коммутатор Ubiquiti USW-FLEX-2.5G-8-POE</model>
@@ -1521,7 +1521,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>25240</price>
+      <price>25190</price>
     </offer>
     <offer sku="AS-84709">
       <model>Устройство для двустороннего ламинирования с автообрезкой Sysform 84709</model>
@@ -1641,7 +1641,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>87530</price>
+      <price>87340</price>
     </offer>
     <offer sku="AS-56235">
       <model>Гарнитура Jabra Evolve 65e MS Link 370</model>
@@ -1705,7 +1705,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>34080</price>
+      <price>34010</price>
     </offer>
     <offer sku="VS-331659">
       <model>Корпус Raijintek ATREUS BT4, Midi-Tower, TG, 4x120mm ARGB, 2xUSB-A 3.0 + 1xUSB Type-C , E-ATX, ATX, mATX, mITX Black</model>
@@ -1713,7 +1713,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>47430</price>
+      <price>47330</price>
     </offer>
     <offer sku="VS-331658">
       <model>Корпус Raijintek ATREUS BT7, Midi-Tower, TG, 7x120mm ARGB, 2xUSB-A 3.0 + 1xUSB Type-C , E-ATX, ATX, mATX, mITX, Black</model>
@@ -1721,7 +1721,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>55100</price>
+      <price>54980</price>
     </offer>
     <offer sku="AS-90083">
       <model>Микрофон петличный MAXHUB MC05B</model>
@@ -1857,7 +1857,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>184450</price>
+      <price>184050</price>
     </offer>
     <offer sku="AS-90708">
       <model>Настольный кронштейн с газлифтом XG MGA-1749 для 1 монитора (17"-49")</model>
@@ -1895,7 +1895,7 @@
       <model>Трансивер H3C SFP-XG-SX-MM850-E</model>
       <brand>H3C</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>36490</price>
     </offer>
@@ -1906,7 +1906,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>16810</price>
+      <price>16780</price>
     </offer>
     <offer sku="VS-336704">
       <model>Пауэрбанк Сhoetech
@@ -1916,7 +1916,7 @@ for Mobile and Apple watch</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>16810</price>
+      <price>16780</price>
     </offer>
     <offer sku="AS-38650">
       <model>Кулер для компьютерного корпуса Thermaltake Riing 12 RGB Sync Edition (3-Fan Pack)</model>
@@ -2012,7 +2012,7 @@ for Mobile and Apple watch</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>137280</price>
+      <price>136980</price>
     </offer>
     <offer sku="AS-69907">
       <model>Коммутатор MikroTik CRS310-1G-5S-4S+IN</model>
@@ -2077,7 +2077,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>25030</price>
+      <price>24980</price>
     </offer>
     <offer sku="VS-332919">
       <model>ИБП FSP FP 650 360W/батарея 12V 7Ah/4 розетки IEC</model>
@@ -2085,7 +2085,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>21190</price>
+      <price>21150</price>
     </offer>
     <offer sku="AS-79114">
       <model>Маршрутизатор Ubiquiti ER-8-XG</model>
@@ -2117,7 +2117,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>730490</price>
+      <price>728900</price>
     </offer>
     <offer sku="AS-83916">
       <model>Блок питания Gamemax RGB PRO 750G Gold</model>
@@ -2205,7 +2205,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>28190</price>
+      <price>28130</price>
     </offer>
     <offer sku="AS-87316">
       <model>Антенна Ubiquiti AMO-2G10</model>
@@ -2229,7 +2229,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>29150</price>
+      <price>29090</price>
     </offer>
     <offer sku="AS-52064">
       <model>Источник бесперебойного питания Legrand Keor SP 2000 ВА</model>
@@ -2333,7 +2333,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>103070</price>
+      <price>102850</price>
     </offer>
     <offer sku="AS-84589">
       <model>Компьютерный корпус Thermaltake S250 TG White без Б/П</model>
@@ -2405,7 +2405,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>143760</price>
+      <price>143450</price>
     </offer>
     <offer sku="AS-84602">
       <model>Компьютерный корпус Thermaltake View 270 Plus TG ARGB Matcha Green без Б/П</model>
@@ -2557,7 +2557,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>47640</price>
+      <price>47540</price>
     </offer>
     <offer sku="VS-331654">
       <model>Корпус RAIJINTEK ARCADIA III-MS4, Mid-Tower, MATX, Mini-ITX, ATX, USB 2.0 Type-A, USB 3.2 Gen 1 Type-A, ARGB- 4x120мм,TG</model>
@@ -2565,7 +2565,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>30920</price>
+      <price>30860</price>
     </offer>
     <offer sku="AS-26122">
       <model>Блок питания Thermaltake Smart Pro RGB 850W (Bronze)</model>
@@ -2709,7 +2709,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>172660</price>
+      <price>172280</price>
     </offer>
     <offer sku="AS-83855">
       <model>Компьютерный корпус Gamemax Precision 2 White без Б/П</model>
@@ -2891,7 +2891,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор D-Link DGS-1210-28MP/ME/B2A</model>
       <brand>D-Link</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>364750</price>
     </offer>
@@ -3117,7 +3117,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>17640</price>
+      <price>17610</price>
     </offer>
     <offer sku="VS-336703">
       <model>Пауэрбанк Choetech
@@ -3126,7 +3126,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>15170</price>
+      <price>15140</price>
     </offer>
     <offer sku="VS-336701">
       <model>Пауэрбанк Choetech
@@ -3135,7 +3135,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>15170</price>
+      <price>15140</price>
     </offer>
     <offer sku="VS-328526">
       <model>Блок питания FSP Hydro Ti PRO 1000W, HTI-1000M, 1000W, 80 PLUS Titanium, Full Modular, ATX12V V3.0,PCIe 5.0,Black,Retail</model>
@@ -3359,7 +3359,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>128430</price>
+      <price>128150</price>
     </offer>
     <offer sku="AS-26097">
       <model>Компьютерный корпус Thermaltake View 31 TG RGB без Б/П</model>
@@ -3599,7 +3599,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>65920</price>
+      <price>65780</price>
     </offer>
     <offer sku="AS-36236">
       <model>Графический планшет Wacom Cintiq 16 (DTK1660K0B) Чёрный</model>
@@ -3919,7 +3919,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>45880</price>
+      <price>45780</price>
     </offer>
     <offer sku="AS-47906">
       <model>Компьютерный корпус Thermaltake Divider 500 TG ARGB без Б/П</model>
@@ -4061,7 +4061,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Удлинитель Legrand стандарт 694563 5x2К+З 3м</model>
       <brand>Legrand</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>14720</price>
     </offer>
@@ -4079,7 +4079,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>113690</price>
+      <price>113440</price>
     </offer>
     <offer sku="AS-55708">
       <model>Компьютерный корпус 1STPLAYER STEAMPUNK SP7 EMOTION VIEW Black без Б/П</model>
@@ -4271,7 +4271,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>58260</price>
+      <price>58140</price>
     </offer>
     <offer sku="VS-332929">
       <model>ИБП FSP FP 1500 900W/батареи 12V 9Ahx2/6 розеток IEC</model>
@@ -4279,7 +4279,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>55680</price>
+      <price>55570</price>
     </offer>
     <offer sku="AS-83912">
       <model>Блок питания Gamemax GZ 850G Gold</model>
@@ -4415,7 +4415,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>122530</price>
+      <price>122270</price>
     </offer>
     <offer sku="AS-43619">
       <model>Блок питания Gamemax RGB 550W Rainbow (Gold)</model>
@@ -4583,7 +4583,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>50970</price>
+      <price>50860</price>
     </offer>
     <offer sku="AS-84592">
       <model>Компьютерный корпус Thermaltake S380 TG White без Б/П</model>
@@ -4751,7 +4751,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>65120</price>
+      <price>64980</price>
     </offer>
     <offer sku="AS-64391">
       <model>Источник бесперебойного питания APC SUA500PDRI</model>
@@ -4815,7 +4815,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>1039270</price>
+      <price>1037000</price>
     </offer>
     <offer sku="AS-38747">
       <model>Компьютерный корпус Thermaltake Divider 500 TG Air без Б/П</model>
@@ -5999,7 +5999,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>52150</price>
+      <price>52040</price>
     </offer>
     <offer sku="AS-86621">
       <model>Гарнитура Jabra Evolve3 75 MS Link390c Black</model>
@@ -6133,7 +6133,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Устройство автоматического ввода резерва CHINT NXZM-125S/3B 100A</model>
       <brand>CHINT</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>202720</price>
     </offer>
@@ -6415,7 +6415,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>15370</price>
+      <price>15350</price>
     </offer>
     <offer sku="AS-65615">
       <model>Графический планшет Huion Kamvas 13 Gen 3 (GS1333)</model>
@@ -6549,9 +6549,9 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>HUB Unitek H1124AGY01  8-in-1 USB-C Hub (1С2A/HDMI/SD/Micro SD/PD 100W, Space Grey</model>
       <brand>UNITEK</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>11110</price>
+      <price>10970</price>
     </offer>
     <offer sku="AS-75692">
       <model>Настольный кронштейн с газлифтом XG MGA-1732D для 2-х мониторов (17"-32")</model>
@@ -6583,7 +6583,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>65120</price>
+      <price>64980</price>
     </offer>
     <offer sku="AS-85457">
       <model>Блок питания GamerStorm PF500X WH</model>
@@ -6623,7 +6623,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>34460</price>
+      <price>34390</price>
     </offer>
     <offer sku="AS-79159">
       <model>Отпариватель вертикальный Timberk T-VGS03</model>
@@ -7149,7 +7149,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Источник бесперебойного питания CyberPower BR1000ELCD</model>
       <brand>CyberPower</brand>
       <availabilities>
-        <availability available="yes" storeId="PP1"/>
+        <availability available="no" storeId="PP1"/>
       </availabilities>
       <price>84600</price>
     </offer>
@@ -7567,7 +7567,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>83030</price>
+      <price>82850</price>
     </offer>
     <offer sku="AS-87283">
       <model>Коммутатор Ubiquiti USW-Pro-XG-10-PoE</model>
@@ -7727,7 +7727,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <availabilities>
         <availability available="yes" storeId="PP1"/>
       </availabilities>
-      <price>42340</price>
+      <price>42250</price>
     </offer>
     <offer sku="AS-64264">
       <model>Гарнитура Jabra Evolve2 55 Link380c MS Stereo Stand</model>
@@ -8381,7 +8381,7 @@ Charging Station, Black, P1131ABK01-EU</model>
       <model>Коммутатор D-Link DGS-1210-28MP/ME/B2A</model>
       <brand>D-Link</brand>
       <availabilities>
-        <availability available="no" storeId="PP1"/>
+        <availability available="yes" storeId="PP1"/>
       </availabilities>
       <price>402350</price>
     </offer>
